@@ -2,7 +2,7 @@
   <img src="banner.png" />
 </p>
 
-# 👋 Hi, I'm Om Kshirsagar 
+# 👋 Hi, I'm Shreyash kad
 
 🚀 **Full Stack Developer**
 💻 Passionate about building modern web applications
@@ -12,8 +12,8 @@
 
 ## 🌐 Connect With Me
 
-* 📧 Email: [orkshirsagar11@gmail.com](mailto:orkshirsagar11@gmail.com)
-* 💼 LinkedIn: https://www.linkedin.com/in/om-kshirsagar-87575a32a
+* 📧 Email: [shreyashkad3127@gmail.com](mailto:shreyashkad3127@gmail.com)
+* 💼 LinkedIn:www.linkedin.com/in/shreyash-kad-4634a3327
   
 
 ---
